@@ -58,3 +58,7 @@ npm run test:unit      # unit tests (mocha)
 npm run test:integration  # integration test (requires VS Code download)
 npm run package        # produce .vsix
 ```
+
+## Download
+
+Prebuilt `.vsix` packages are attached to every [GitHub Release](https://github.com/Raevaen/api-boilerplate/releases). The rolling `latest` release always points at the newest build; the workflow run page also exposes the artifact.
