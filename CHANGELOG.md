@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Fixed: root namespace now derives from the `.csproj` filename instead of the workspace folder name.
+
 ## 0.1.1
 
 - Fixed: generated folders now use capitalized names (`Controllers`, `Services`, `Repositories`, `Models`).
