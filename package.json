@@ -4,8 +4,12 @@
   "description": "Generate .NET API resources (Controller, Service, Repository) with CRUD operations. Repository methods are generated as NotImplementedException stubs.",
   "version": "0.1.0",
   "publisher": "azraevaen",
-  "engines": { "vscode": "^1.85.0" },
-  "categories": ["Other"],
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
@@ -16,7 +20,10 @@
     ],
     "menus": {
       "explorer/context": [
-        { "command": "dotnetApiScaffold.generateResource", "group": "navigation" }
+        {
+          "command": "dotnetApiScaffold.generateResource",
+          "group": "navigation"
+        }
       ]
     },
     "configuration": {
@@ -67,6 +74,7 @@
     "@types/node": "^20.11.0",
     "@types/vscode": "^1.85.0",
     "@vscode/test-electron": "^3.0.0",
+    "@vscode/vsce": "^3.9.2",
     "glob": "^10.3.10",
     "mocha": "^10.2.0",
     "typescript": "^5.3.3"

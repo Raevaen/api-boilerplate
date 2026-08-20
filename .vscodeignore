@@ -3,5 +3,7 @@ src/**
 tsconfig.json
 docs/**
 .gitignore
+.hermes/**
+out/test/**
 **/*.map
 **/*.test.js
