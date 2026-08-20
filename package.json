@@ -1,0 +1,74 @@
+{
+  "name": "dotnet-api-scaffold",
+  "displayName": ".NET API Scaffold",
+  "description": "Generate .NET API resources (Controller, Service, Repository) with CRUD operations. Repository methods are generated as NotImplementedException stubs.",
+  "version": "0.1.0",
+  "publisher": "azraevaen",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "dotnetApiScaffold.generateResource",
+        "title": ".NET API Scaffold: Generate Resource"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        { "command": "dotnetApiScaffold.generateResource", "group": "navigation" }
+      ]
+    },
+    "configuration": {
+      "title": ".NET API Scaffold",
+      "properties": {
+        "dotnetApiScaffold.folders.controllers": {
+          "type": "string",
+          "default": "controllers",
+          "description": "Folder for generated controllers."
+        },
+        "dotnetApiScaffold.folders.services": {
+          "type": "string",
+          "default": "services",
+          "description": "Folder for generated services."
+        },
+        "dotnetApiScaffold.folders.repositories": {
+          "type": "string",
+          "default": "repositories",
+          "description": "Folder for generated repositories."
+        },
+        "dotnetApiScaffold.folders.models": {
+          "type": "string",
+          "default": "models",
+          "description": "Folder for generated models."
+        },
+        "dotnetApiScaffold.defaultWithInterfaces": {
+          "type": "boolean",
+          "default": true,
+          "description": "Default answer for the 'generate interfaces' prompt."
+        },
+        "dotnetApiScaffold.rootNamespace": {
+          "type": "string",
+          "default": "",
+          "description": "Override root namespace. Leave empty to auto-detect from .csproj."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test:unit": "npm run compile && mocha \"out/test/unit/**/*.test.js\"",
+    "test:integration": "npm run compile && node ./out/test/runTest.js",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/test-electron": "^3.0.0",
+    "glob": "^10.3.10",
+    "mocha": "^10.2.0",
+    "typescript": "^5.3.3"
+  }
+}
