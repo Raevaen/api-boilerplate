@@ -12,10 +12,10 @@ const config: ResourceConfig = {
 };
 
 const folders = {
-  controllers: 'controllers',
-  services: 'services',
-  repositories: 'repositories',
-  models: 'models',
+  controllers: 'Controllers',
+  services: 'Services',
+  repositories: 'Repositories',
+  models: 'Models',
 };
 
 describe('buildScaffoldPlan', () => {
@@ -23,12 +23,12 @@ describe('buildScaffoldPlan', () => {
     const files = buildScaffoldPlan(config, folders);
     const paths = files.map((f) => f.relativePath).sort();
     assert.deepStrictEqual(paths, [
-      'controllers/ProductsController.cs',
-      'models/Product.cs',
-      'repositories/IProductRepository.cs',
-      'repositories/ProductRepository.cs',
-      'services/IProductService.cs',
-      'services/ProductService.cs',
+      'Controllers/ProductsController.cs',
+      'Models/Product.cs',
+      'Repositories/IProductRepository.cs',
+      'Repositories/ProductRepository.cs',
+      'Services/IProductService.cs',
+      'Services/ProductService.cs',
     ]);
   });
   it('omits interfaces when useInterfaces=false', () => {
@@ -39,6 +39,6 @@ describe('buildScaffoldPlan', () => {
   });
   it('skips the model when modelFound=true', () => {
     const files = buildScaffoldPlan({ ...config, modelFound: true }, folders);
-    assert.ok(!files.some((f) => f.relativePath.includes('models/')));
+    assert.ok(!files.some((f) => f.relativePath.includes('Models/')));
   });
 });

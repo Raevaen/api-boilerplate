@@ -20,10 +20,10 @@ function validateResourceName(value: string): string | undefined {
 function readFolders() {
   const c = vscode.workspace.getConfiguration('dotnetApiScaffold');
   return {
-    controllers: c.get<string>('folders.controllers', 'controllers'),
-    services: c.get<string>('folders.services', 'services'),
-    repositories: c.get<string>('folders.repositories', 'repositories'),
-    models: c.get<string>('folders.models', 'models'),
+    controllers: c.get<string>('folders.controllers', 'Controllers'),
+    services: c.get<string>('folders.services', 'Services'),
+    repositories: c.get<string>('folders.repositories', 'Repositories'),
+    models: c.get<string>('folders.models', 'Models'),
   };
 }
 

@@ -2,7 +2,7 @@
   "name": "dotnet-api-scaffold",
   "displayName": ".NET API Scaffold",
   "description": "Generate .NET API resources (Controller, Service, Repository) with CRUD operations. Repository methods are generated as NotImplementedException stubs.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "azraevaen",
   "engines": {
     "vscode": "^1.85.0"
@@ -31,22 +31,22 @@
       "properties": {
         "dotnetApiScaffold.folders.controllers": {
           "type": "string",
-          "default": "controllers",
+          "default": "Controllers",
           "description": "Folder for generated controllers."
         },
         "dotnetApiScaffold.folders.services": {
           "type": "string",
-          "default": "services",
+          "default": "Services",
           "description": "Folder for generated services."
         },
         "dotnetApiScaffold.folders.repositories": {
           "type": "string",
-          "default": "repositories",
+          "default": "Repositories",
           "description": "Folder for generated repositories."
         },
         "dotnetApiScaffold.folders.models": {
           "type": "string",
-          "default": "models",
+          "default": "Models",
           "description": "Folder for generated models."
         },
         "dotnetApiScaffold.defaultWithInterfaces": {

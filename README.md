@@ -25,22 +25,22 @@ Generate a full ASP.NET Core API resource — controller, service, and repositor
 For a `Product` model with interfaces enabled:
 
 ```
-controllers/ProductsController.cs
-services/IProductService.cs
-services/ProductService.cs
-repositories/IProductRepository.cs
-repositories/ProductRepository.cs
-models/Product.cs            (only if the model did not already exist)
+Controllers/ProductsController.cs
+Services/IProductService.cs
+Services/ProductService.cs
+Repositories/IProductRepository.cs
+Repositories/ProductRepository.cs
+Models/Product.cs            (only if the model did not already exist)
 ```
 
 ## Configuration
 
 | Setting | Default | Description |
 | --- | --- | --- |
-| `dotnetApiScaffold.folders.controllers` | `controllers` | Folder for controllers |
-| `dotnetApiScaffold.folders.services` | `services` | Folder for services |
-| `dotnetApiScaffold.folders.repositories` | `repositories` | Folder for repositories |
-| `dotnetApiScaffold.folders.models` | `models` | Folder for models |
+| `dotnetApiScaffold.folders.controllers` | `Controllers` | Folder for controllers |
+| `dotnetApiScaffold.folders.services` | `Services` | Folder for services |
+| `dotnetApiScaffold.folders.repositories` | `Repositories` | Folder for repositories |
+| `dotnetApiScaffold.folders.models` | `Models` | Folder for models |
 | `dotnetApiScaffold.defaultWithInterfaces` | `true` | Default answer for the interfaces prompt |
 | `dotnetApiScaffold.rootNamespace` | `""` | Override the root namespace (empty = auto-detect from `.csproj`) |
 
