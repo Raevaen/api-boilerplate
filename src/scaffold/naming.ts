@@ -8,6 +8,7 @@ export function toPascalCase(input: string): string {
     .join('');
 }
 
+// This is a simple pluralization function for English nouns.
 export function pluralize(word: string): string {
   if (/[^aeiou]y$/i.test(word)) {
     return word.slice(0, -1) + 'ies';

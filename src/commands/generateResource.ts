@@ -4,7 +4,7 @@ import { detectRootNamespace } from '../scaffold/namespaceDetector';
 import { locateModel } from '../scaffold/modelLocator';
 import { buildScaffoldPlan } from '../scaffold/scaffoldPlanner';
 import { writeScaffoldFiles } from '../scaffold/fileWriter';
-import { offerRegisterDependencies } from '../scaffold/diRegistrar';
+import { offerRegisterDependencies } from '../scaffold/diRegistration';
 import { ResourceConfig } from '../scaffold/types';
 
 function validateResourceName(value: string): string | undefined {
